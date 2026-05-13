@@ -1,0 +1,61 @@
+# ============================
+# Django / Python
+# ============================
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+backups/
+
+# Media / static
+media/
+static/
+
+# ============================
+# Secrets & local config
+# ============================
+.env
+config.py
+settings_local.py
+secrets.json
+neo4j_password.txt
+
+# ============================
+# Data files (large)
+# ============================
+data/
+*.csv
+*.tsv
+*.xlsx
+*.zip
+*.tar.gz
+*.rar
+*.pkl
+*.h5
+*.model
+
+# ============================
+# Dev notes
+# ============================
+docs/
+logs/
